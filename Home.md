@@ -1,7 +1,7 @@
-#Server
+# Server
 Ligger på port 3306
 
-#Klient
+# Klient
 Pratar med servern
 
 * mysql klient
